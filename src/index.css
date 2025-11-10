@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-yellow-100: #fef9c3;
+  --color-yellow-200: #fef08a;
+  --color-yellow-300: #fde047;
+}
+
+body {
+  @apply bg-gradient-to-b from-[--color-yellow-100] via-[--color-yellow-200] to-[--color-yellow-300] text-gray-900 font-sans min-h-screen;
+}
